@@ -4,8 +4,8 @@
   "description": "Learning how to host nodejs api built with express on heroku",
   "main": "index.js",
   "scripts": {
-    "start": "node init && node index.js",
-    "dev": "node init && nodemon"
+    "start": "node index.js",
+    "dev": "nodemon"
   },
   "keywords": [
     "Heroku",
